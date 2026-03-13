@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Gallery</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#009688;
+}
+
+header{
+background:#00695C;
+text-align:center;
+color: #cac5c3;
+padding:25px;
+}
+
+nav{
+background:#00695C;
+text-align:center;
+padding:12px;
+}
+
+nav a{
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+color:#cac5c3;
+}
+nav a:hover{
+color:#2c2929;
+}
+.gallery{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+padding:30px;
+}
+
+.card{
+background:#ffeedd;
+padding:15px;
+border-radius:10px;
+text-align:center;
+cursor:pointer;
+transition:0.4s;
+}
+
+.card:hover{
+transform:scale(1.08);
+}
+
+.card img{
+width:100%;
+border-radius:8px;
+}
+
+.popup{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+justify-content:center;
+align-items:center;
+}
+
+.popup-content{
+background:white;
+padding:20px;
+width:300px;
+border-radius:10px;
+text-align:center;
+}
+
+.popup button{
+margin-top:15px;
+padding:8px 15px;
+border:none;
+background:#00695C;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+footer{
+background:#00695C;
+text-align:center;
+color: #cac5c3;
+padding:5px;
+position: fixed;
+bottom: 0;
+width: 100%;
+margin-bottom: 10px;
+}
+
+</style>
+<script>
+function show(text){
+document.getElementById("popupText").innerText=text;
+document.getElementById("popup").style.display="flex";
+}
+
+function closePopup(){
+document.getElementById("popup").style.display="none";
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>Art Gallery Collection</h1>
+</header>
+
+<nav>
+<a href="index.html">Index</a>
+<a href="gallery.html">Gallery</a>
+<a href="artists.html">Artists</a>
+<a href="events.html">Events</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<section class="gallery">
+
+<div class="card" onclick="show('Madhubani painting is a traditional art form from Bihar. It uses bright natural colors and beautiful patterns. Artists often paint themes from nature and mythology. The designs include flowers, animals, and geometric shapes. This art style is famous around the world.')">
+<img src="https://tse3.mm.bing.net/th/id/OIP.Nc6bfnviPor8Rw9DiXLxIAHaFU?pid=Api&P=0&h=180">
+<h3>Madhubani</h3>
+</div>
+
+<div class="card" onclick="show('Warli painting comes from the tribal communities of Maharashtra. It uses simple shapes like circles and triangles. The paintings represent daily village life. Artists draw with white pigment on mud walls. It reflects harmony between humans and nature.')">
+<img src="https://tse1.mm.bing.net/th/id/OIP.5nbQoWhtq591Aiund-8rNQHaFT?pid=Api&P=0&h=180">
+<h3>Warli Art</h3>
+</div>
+
+<div class="card" onclick="show('Pattachitra is a traditional painting from Odisha. It is known for detailed patterns and mythological stories. Artists use natural colors made from minerals. The paintings often show scenes from Ramayana and Mahabharata. This art form is several centuries old.')">
+<img src="https://tse1.mm.bing.net/th/id/OIP.eZkJdg5XORNBhHy5A_qo4wHaFO?pid=Api&P=0&h=180">
+<h3>Pattachitra</h3>
+</div>
+
+<div class="card" onclick="show('Tanjore painting originated in Tamil Nadu. It is famous for rich colors and gold foil decoration. The paintings usually depict Hindu gods and goddesses. The artwork has a three dimensional look. It is considered a classical South Indian art form.')">
+<img src="https://tse3.mm.bing.net/th/id/OIP.fmau0bjGldE3KVrpzXF_AwHaE8?pid=Api&P=0&h=180">
+<h3>Tanjore Painting</h3>
+</div>
+
+<div class="card" onclick="show('Miniature paintings developed during the Mughal era. They are small but very detailed artworks. Artists used extremely fine brushes. The paintings show royal life, battles, and nature scenes. They are admired for their precision and beauty.')">
+<img src="https://tse3.mm.bing.net/th/id/OIP.IPLgP0Oth3YaNOO9qgd4KAHaE1?pid=Api&P=0&h=180">
+<h3>Miniature Art</h3>
+</div>
+
+<div class="card" onclick="show('Kalamkari art comes from Andhra Pradesh and Telangana. The word means drawing with a pen. Artists use natural dyes and bamboo pens. The paintings tell mythological stories. This art form is famous for storytelling through images.')">
+<img src="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/9f037d100777377.5f103237af1a1.jpg">
+<h3>Kalamkari Art</h3>
+</div>
+
+<div class="card" onclick="show('Gond art belongs to the Gond tribal community. It uses bright colors and detailed patterns. The paintings represent animals, forests, and folklore stories. Each design includes dots and lines. Gond art celebrates nature and tribal traditions.')">
+<img src="https://tse2.mm.bing.net/th/id/OIP.PD86hJ_8G7qPI7sBo2S4YwHaEt?pid=Api&P=0&h=180">
+<h3>Gond Art</h3>
+</div>
+
+<div class="card" onclick="show('Phad painting is a traditional art from Rajasthan. It is painted on long cloth scrolls. The artwork tells stories of folk heroes and deities. Artists use bold lines and bright colors. These paintings were used during storytelling performances.')">
+<img src="https://caleidoscope.in/wp-content/uploads/2021/06/Phad-Painting.jpg">
+<h3>Phad Painting</h3>
+</div>
+
+<div class="card" onclick="show('Kalighat painting started in Kolkata during the 19th century. Artists painted on paper using bold colors and simple lines. The paintings often show Hindu gods and social scenes. This art became popular among pilgrims visiting the Kalighat temple. It is known for its expressive style.')">
+<img src="https://i0.wp.com/www.gktoday.in/wp-content/uploads/2014/09/Kalighat-Painting-1762154508.jpg?fit=300%2C200&ssl=1">
+<h3>Kalighat Painting</h3>
+</div>
+
+<div class="card" onclick="show('Cheriyal scroll painting comes from Telangana. It is a traditional storytelling art painted on long scrolls. Artists use bright colors and natural materials. The paintings depict scenes from epics and village life. This art was used by storytellers to narrate folk tales.')">
+<img src="https://media.assettype.com/tnm%2Fimport%2Fsites%2Fall%2Fvar%2Fwww%2Fimages%2Fscroll.jpg?w=640&auto=format%2Ccompress">
+<h3>Cheriyal Scroll Painting</h3>
+</div>
+
+<div class="card" onclick="show('Pichwai painting is a traditional art from Rajasthan. It is usually painted on cloth behind Krishna idols in temples. The paintings show scenes from the life of Lord Krishna. Artists use rich colors and detailed decorations. It is famous for its devotional themes.')">
+<img src="https://www.morphico.com/_ipx/_/images/st2383422455-empty.jpg">
+<h3>Pichwai Painting</h3>
+</div>
+
+<div class="card" onclick="show('Saura painting is a tribal art from Odisha. It uses simple human and animal figures arranged in patterns. The art is traditionally painted on house walls. The paintings represent rituals, festivals, and nature. It reflects the culture of the Saura tribe.')">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCXcGmtdSrQH1lduuc6o7HUzAnUBiLkL5jug&s">
+<h3>Saura Art</h3>
+</div>
+
+<div id="popup" class="popup">
+   <div class="popup-content">
+      <p id="popupText"></p>
+      <button onclick="closePopup()">Close</button>
+   </div>
+</div>
+
+</section>
+
+
+<footer>
+<p>Explore the beauty of Indian art</p>
+</footer>
+
+</body>
+</html>
